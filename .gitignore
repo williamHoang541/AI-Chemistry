@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+temp/
+artifacts/*.mp4
+
+# Test cache
+.pytest_cache/
+
+# FFmpeg binaries (nặng, không cần commit)
+ffmpeg.exe
+ffprobe.exe
+
+# Temp test file
+test_svg.py

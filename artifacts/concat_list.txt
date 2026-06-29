@@ -1,0 +1,5 @@
+file 'D:\ai-chemistry-video\temp\88f5a462-2797-421d-8e56-6c5975c0d8ac\clip_01.mp4'
+file 'D:\ai-chemistry-video\temp\88f5a462-2797-421d-8e56-6c5975c0d8ac\clip_02.mp4'
+file 'D:\ai-chemistry-video\temp\88f5a462-2797-421d-8e56-6c5975c0d8ac\clip_03.mp4'
+file 'D:\ai-chemistry-video\temp\88f5a462-2797-421d-8e56-6c5975c0d8ac\clip_04.mp4'
+file 'D:\ai-chemistry-video\temp\88f5a462-2797-421d-8e56-6c5975c0d8ac\clip_05.mp4'
