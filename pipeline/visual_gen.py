@@ -34,7 +34,7 @@ async def generate_slide_visual(slide_index, visual_description, visual_type, jo
         raise ValueError(f"Invalid SVG from LLM: {svg[:100]}...")
     return await _svg_to_png(svg, output_path)
 
-async def generate_all_visuals(slides, job_temp_dir) -> list[Path]:
+async def generate_all_visuals(slides, job_temp_dir, cost_info=None) -> list[Path]:
     paths = []
     for slide in slides:
         path = await generate_slide_visual(slide["index"],
@@ -146,3 +146,6 @@ async def _generic_diagram(description, visual_type, output_path) -> Path | None
     except Exception as e:
         logger.warning(f"Generic diagram failed: {e}")
         return None
+def get_manim_mp4(slide_index, job_temp_dir):
+    """Project khong dung Manim — luon return None de runner.py fallback sang PNG."""
+    return None
